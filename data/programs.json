@@ -1,0 +1,17 @@
+[
+  {"id":1,"name":"Full Body","goal":"ძალის მომატება","level":"დამწყები","duration":45,"description":"მთელი სხეულის მარტივი ვარჯიში."},
+  {"id":2,"name":"Cardio Start","goal":"წონის კლება","level":"დამწყები","duration":30,"description":"მსუბუქი კარდიო ვარჯიში."},
+  {"id":3,"name":"Power Training","goal":"ძალის მომატება","level":"მაღალი","duration":60,"description":"ძალის გასაძლიერებელი პროგრამა."},
+  {"id":4,"name":"Endurance Run","goal":"გამძლეობა","level":"საშუალო","duration":40,"description":"გამძლეობის გასაუმჯობესებელი ვარჯიში."},
+  {"id":5,"name":"Core Basics","goal":"ძალის მომატება","level":"დამწყები","duration":25,"description":"მუცლისა და ზურგის კუნთებისთვის."},
+  {"id":6,"name":"HIIT Training","goal":"წონის კლება","level":"მაღალი","duration":35,"description":"ინტენსიური ინტერვალური ვარჯიში."},
+  {"id":7,"name":"Cycle Fit","goal":"გამძლეობა","level":"საშუალო","duration":40,"description":"ველოტრენაჟორზე ვარჯიში."},
+  {"id":8,"name":"Leg Day","goal":"ძალის მომატება","level":"საშუალო","duration":50,"description":"ფეხის კუნთების ვარჯიში."},
+  {"id":9,"name":"Easy Yoga","goal":"გამძლეობა","level":"დამწყები","duration":35,"description":"მოქნილობისა და ბალანსის ვარჯიში."},
+  {"id":10,"name":"Fat Burn","goal":"წონის კლება","level":"საშუალო","duration":45,"description":"აქტიური კალორიების წვის ვარჯიში."},
+  {"id":11,"name":"Upper Body","goal":"ძალის მომატება","level":"საშუალო","duration":45,"description":"ზედა ტანის კუნთებისთვის."},
+  {"id":12,"name":"Long Run","goal":"გამძლეობა","level":"მაღალი","duration":60,"description":"ხანგრძლივი გამძლეობის ვარჯიში."},
+  {"id":13,"name":"Stretching","goal":"გამძლეობა","level":"დამწყები","duration":20,"description":"გაჭიმვის მარტივი პროგრამა."},
+  {"id":14,"name":"Strength Plus","goal":"ძალის მომატება","level":"მაღალი","duration":55,"description":"ძალისა და კუნთების განვითარება."},
+  {"id":15,"name":"Cardio Mix","goal":"წონის კლება","level":"საშუალო","duration":40,"description":"სხვადასხვა კარდიო ვარჯიშის კომბინაცია."}
+]

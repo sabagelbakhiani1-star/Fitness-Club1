@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fitness Club | ჩემი პროფილი</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="index.html">FITNESS CLUB</a>
+    <button class="menu-button" id="menuButton">მენიუ ☰</button>
+    <nav id="mainNav">
+      <a href="index.html">მთავარი</a><a href="programs.html">პროგრამები</a>
+      <a href="trainers.html">ტრენერები</a><a href="membership.html">აბონემენტი</a><a class="active" href="profile.html">ჩემი პროფილი</a>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="page-heading"><p class="small-title">შენი პირადი სივრცე</p><h1>ჩემი პროფილი</h1><p>შეავსე ფორმა და აღრიცხე დასრულებული ვარჯიშები.</p></section>
+    <section class="form-card">
+      <h2>რეგისტრაცია</h2>
+      <form id="registerForm">
+        <label for="userName">სახელი</label><input id="userName" name="userName" type="text" placeholder="მაგალითად, საბა">
+        <label for="userEmail">ელფოსტა</label><input id="userEmail" name="userEmail" type="email" placeholder="name@example.com">
+        <label for="userAge">ასაკი</label><input id="userAge" name="userAge" type="number" placeholder="ასაკი">
+        <button class="button" type="submit">შენახვა</button>
+        <p id="formMessage" class="message"></p>
+      </form>
+    </section>
+    <section class="form-card section">
+      <h2>ჩემი ვარჯიშები</h2>
+      <p>დასრულებული ვარჯიშები: <strong id="workoutCount">0</strong></p>
+      <button class="button" id="addWorkout">ვარჯიში დავასრულე</button>
+      <button class="button button-light" id="resetWorkout">ნულიდან დაწყება</button>
+      <p id="workoutMessage" class="message"></p>
+    </section>
+    <section class="form-card section">
+      <h2>შენახული ინფორმაცია</h2>
+      <div id="savedProfile" class="muted">ჯერ მომხმარებლის მონაცემები არ არის შენახული.</div>
+    </section>
+  </main>
+  <footer>© 2026 Fitness Club</footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
+  <script type="module" src="js/profile.js"></script>
+</body>
+</html>

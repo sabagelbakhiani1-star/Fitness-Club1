@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fitness Club | აბონემენტი</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="index.html">FITNESS CLUB</a>
+    <button class="menu-button" id="menuButton">მენიუ ☰</button>
+    <nav id="mainNav">
+      <a href="index.html">მთავარი</a><a href="programs.html">პროგრამები</a>
+      <a href="trainers.html">ტრენერები</a><a class="active" href="membership.html">აბონემენტი</a><a href="profile.html">ჩემი პროფილი</a>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="page-heading"><p class="small-title">შეარჩიე შენი პაკეტი</p><h1>აბონემენტები</h1><p>აირჩიე აბონემენტი და დამატებითი მომსახურება.</p></section>
+    <section class="cards">
+      <article class="card"><h3>Basic</h3><p>დარბაზით სარგებლობა</p><strong>60 ₾ / თვე</strong></article>
+      <article class="card"><h3>Standard</h3><p>დარბაზი + ჯგუფური ვარჯიში</p><strong>90 ₾ / თვე</strong></article>
+      <article class="card"><h3>Premium</h3><p>დარბაზი + ჯგუფური + პირადი კონსულტაცია</p><strong>130 ₾ / თვე</strong></article>
+    </section>
+    <section class="form-card section">
+      <h2>ფასის გამოთვლა</h2>
+      <label for="planSelect">აბონემენტი</label>
+      <select id="planSelect">
+        <option value="60">Basic — 60 ₾</option><option value="90">Standard — 90 ₾</option><option value="130">Premium — 130 ₾</option>
+      </select>
+      <label for="monthsSelect">თვეების რაოდენობა</label>
+      <select id="monthsSelect"><option value="1">1 თვე</option><option value="3">3 თვე (5% ფასდაკლება)</option><option value="6">6 თვე (10% ფასდაკლება)</option></select>
+      <label class="check-label"><input type="checkbox" id="personalTrainer"> პირადი ტრენერი (+40 ₾ თვეში)</label>
+      <button class="button" id="calculateButton">ფასის გამოთვლა</button>
+      <p id="priceResult" class="result">აირჩიე პაკეტი ფასის სანახავად.</p>
+    </section>
+  </main>
+  <footer>© 2026 Fitness Club</footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script type="module" src="js/membership.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fitness Club | ტრენერები</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="index.html">FITNESS CLUB</a>
+    <button class="menu-button" id="menuButton">მენიუ ☰</button>
+    <nav id="mainNav">
+      <a href="index.html">მთავარი</a><a href="programs.html">პროგრამები</a>
+      <a class="active" href="trainers.html">ტრენერები</a><a href="membership.html">აბონემენტი</a><a href="profile.html">ჩემი პროფილი</a>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="page-heading"><p class="small-title">ჩვენი გუნდი</p><h1>აირჩიე ტრენერი</h1><p>ტრენერები გაფილტრე სპეციალიზაციის მიხედვით.</p></section>
+    <section class="filters">
+      <select id="specialtyFilter">
+        <option value="ყველა">ყველა სპეციალიზაცია</option>
+        <option value="ძალის ვარჯიში">ძალის ვარჯიში</option>
+        <option value="კარდიო">კარდიო</option>
+        <option value="იოგა">იოგა</option>
+      </select>
+    </section>
+    <div id="trainerList" class="cards"></div>
+    <p id="trainerMessage" class="message"></p>
+  </main>
+  <footer>© 2026 Fitness Club</footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script type="module" src="js/trainers.js"></script>
+</body>
+</html>
